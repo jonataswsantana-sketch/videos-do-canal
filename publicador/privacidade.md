@@ -7,6 +7,7 @@ O [Publicador Novelo](README.md) é um programa de uso próprio do canal Novelo,
 ## O que o programa acessa
 
 - **Envio de vídeos:** para enviar vídeos, títulos, descrições, tags e capas ao canal autorizado, e para agendar a publicação.
+- **Playlists:** para criar playlists do canal e colocar os vídeos enviados nelas. A permissão do Google para isso é a de gerenciar a conta do YouTube, mas o programa só a usa para as tarefas desta lista.
 - **Leitura da conta do YouTube:** para conferir o nome e o código do canal antes de cada envio e a situação dos vídeos enviados.
 
 ## O que é guardado
